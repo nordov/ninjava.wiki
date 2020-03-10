@@ -1,5 +1,5 @@
-# JS Project Proposal: Ninjava Game
-Background
+#JS Project Proposal: Ninjava Game
+##Background
 Ninjava is an online javascript multiplayer game where players select a Ninja character and go through fights against other users to reach the top of the fighting Board. The fights would not be an ordinary realtime 1on1 but instead, each player will select their set of attacks and defense moves prior to the beginning of the fight. The results of the fight would not necessarily be available immediately but rather after all players had entered their moves. This would make the game be able to played among players in different timezones at different times within a reasonable time window set by the game.
 Each player will submit a collection of 5 moves/positions. There will be 3 attack positions and 3 defense positions: up, middle and low accordingly. If Player 1 selected an Up attack position and Player 2 selected an Up Defense position then Player 2 would have successfully blocked Player 1’s move. In the same scenario, if Player 2 had selected a Low defense position then 1 hit point would be credited to Player 1. Whichever player has the most hit points at the end of the fight wins and moves up one point on the board 
 Functionality & MVP
